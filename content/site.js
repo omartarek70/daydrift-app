@@ -35,7 +35,7 @@ const site = {
   },
   pages: {
     home: [
-      { type: 'hero', variant: 'split', eyebrow: 'A daily planner that ends', title: 'Plan three things. Do them. Stop.', sub: 'Daydrift is a planner with a hard limit: three priorities a day, a short list, and a finish line. Free on iOS, Android and the web.', image: '/images/daydrift-hero.jpg', imageAlt: 'Desk with a notebook and a phone', actions: [ { label: 'Get it free', href: '/pricing' }, { label: 'See how it works', href: '/work', style: 'ghost' } ], meta: ['iOS · Android · Web', 'Free tier', 'No ads'] },
+      { type: 'hero', scene: 'planner', variant: 'split', eyebrow: 'A daily planner that ends', title: 'Plan three things. Do them. Stop.', sub: 'Daydrift is a planner with a hard limit: three priorities a day, a short list, and a finish line. Free on iOS, Android and the web.', image: '/images/daydrift-hero.jpg', imageAlt: 'Desk with a notebook and a phone', actions: [ { label: 'Get it free', href: '/pricing' }, { label: 'See how it works', href: '/work', style: 'ghost' } ], meta: ['iOS · Android · Web', 'Free tier', 'No ads'] },
       { type: 'stats', items: [ { value: '3', label: 'Priorities a day' }, { value: '18 min', label: 'Average planning time' }, { value: '4.8', label: 'App Store rating' }, { value: '61k', label: 'Daily users' } ] },
       { type: 'cards', eyebrow: 'Features', title: 'Four things, done properly.', text: 'Daydrift does not try to be a project manager, a note app and a calendar. It is a planner, and it is good at one thing.', action: { label: 'All features', href: '/services' }, cols: 4, items: [
         { num: '01', title: 'Three priorities', text: 'You cannot add a fourth. The limit is the feature.', href: '/services/three-priorities' },
